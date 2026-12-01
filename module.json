@@ -1,0 +1,152 @@
+{
+  "id": "jornadas-heroicas-t20",
+  "title": "Jornadas Heroicas (T20)",
+  "description": "Coleção unificada para Foundry VTT (v13 e v14) com 3 campanhas completas de Tormenta20 (Níveis 1 a 20): Coração de Rubi (JdA), Duelo de Dragões (RT20 #01–#20) e A Libertação de Valkaria (Edição 2025). Organizado em 3 pastas limpas nos compêndios: Importar Aventuras (32 Aventuras 1-clique que importam criaturas, mapas, diários e itens já em pastas organizadas), Itens, Armas e Recompensas (138 documentos) e Distinções, Raças e Origens (48 documentos) — 100% local em .webp, sem poluir os compêndios com atores soltos.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "rpgascencion",
+      "url": "https://github.com/rpgascencion",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "tormenta20",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.5.0",
+          "verified": "1.5.025"
+        }
+      }
+    ],
+    "conflicts": [
+      {
+        "id": "coracao-de-rubi-t20",
+        "type": "module",
+        "reason": "Coração de Rubi já está incluída em Jornadas Heroicas (T20). Desative o módulo avulso para evitar duplicação."
+      },
+      {
+        "id": "duelo-de-dragoes-t20",
+        "type": "module",
+        "reason": "Duelo de Dragões já está incluída em Jornadas Heroicas (T20). Desative o módulo avulso para evitar duplicação."
+      },
+      {
+        "id": "libertacao-de-valkaria-t20",
+        "type": "module",
+        "reason": "A Libertação de Valkaria já está incluída em Jornadas Heroicas (T20). Desative o módulo avulso para evitar duplicação."
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "packs": [
+    {
+      "name": "jh-coracao-de-rubi-aventuras",
+      "label": "Coração de Rubi — Aventuras (Importar)",
+      "path": "packs/coracao-de-rubi-aventuras",
+      "type": "Adventure",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "jh-duelo-de-dragoes-aventuras",
+      "label": "Duelo de Dragões — Aventuras (Importar)",
+      "path": "packs/duelo-de-dragoes-aventuras",
+      "type": "Adventure",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "jh-libertacao-de-valkaria-aventuras",
+      "label": "Libertação de Valkaria — Aventuras (Importar)",
+      "path": "packs/libertacao-de-valkaria-aventuras",
+      "type": "Adventure",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "jh-itens",
+      "label": "Jornadas Heroicas — Itens, Armas e Recompensas",
+      "path": "packs/itens",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "jh-distincoes",
+      "label": "Jornadas Heroicas — Distinções, Raças e Origens",
+      "path": "packs/distincoes",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Jornadas Heroicas (T20)",
+      "sorting": "m",
+      "color": "#9b1c24",
+      "packs": [],
+      "folders": [
+        {
+          "name": "Importar Aventuras",
+          "sorting": "m",
+          "color": "#a82436",
+          "packs": [
+            "jh-coracao-de-rubi-aventuras",
+            "jh-duelo-de-dragoes-aventuras",
+            "jh-libertacao-de-valkaria-aventuras"
+          ]
+        },
+        {
+          "name": "Itens, Armas e Recompensas",
+          "sorting": "m",
+          "color": "#c98a1c",
+          "packs": [
+            "jh-itens"
+          ]
+        },
+        {
+          "name": "Distinções, Raças e Origens",
+          "sorting": "m",
+          "color": "#6a1b9a",
+          "packs": [
+            "jh-distincoes"
+          ]
+        }
+      ]
+    }
+  ],
+  "url": "https://github.com/rpgascencion/jornadas-heroicas-t20",
+  "manifest": "https://raw.githubusercontent.com/rpgascencion/jornadas-heroicas-t20/main/module.json",
+  "download": "https://raw.githubusercontent.com/rpgascencion/jornadas-heroicas-t20/main/jornadas-heroicas-t20.zip",
+  "readme": "https://raw.githubusercontent.com/rpgascencion/jornadas-heroicas-t20/main/README.md"
+}
